@@ -1,0 +1,126 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 700px;
+  padding: 36px 24px 40px;
+  background: var(--panel);
+  border: 4px solid var(--ink);
+  box-shadow:
+    0 0 0 6px var(--pink),
+    12px 12px 0 6px var(--shadow);
+}
+
+.card::before,
+.card::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: var(--yellow);
+  border: 4px solid var(--bg-deep);
+}
+
+.card::before {
+  top: -7px;
+  left: -7px;
+}
+
+.card::after {
+  bottom: -7px;
+  right: -7px;
+  background: var(--cyan);
+}
+
+.photo-frame {
+  width: 100%;
+  padding: 6px;
+  background: var(--ink);
+  border: 4px solid var(--yellow);
+  box-shadow: 8px 8px 0 var(--shadow);
+}
+
+.photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  image-rendering: pixelated;
+  background: var(--bg-mid);
+}
+
+.title {
+  margin: 24px 0 12px;
+  font-size: 40px;
+  font-weight: normal;
+  line-height: 1.6;
+  letter-spacing: 2px;
+  text-shadow:
+    3px 0 0 var(--bg-deep),
+    -3px 0 0 var(--bg-deep),
+    0 3px 0 var(--bg-deep),
+    0 -3px 0 var(--bg-deep),
+    6px 6px 0 var(--bg-mid);
+}
+
+.subtitle {
+  margin: 0 0 10px;
+  font-size: 12px;
+  line-height: 2;
+  color: var(--text-soft);
+}
+
+.tips {
+  margin: 0 0 28px;
+  font-size: 20px;
+}
+
+.tips1 {
+  margin: 40px 0 0 0;
+  font-size: 20px;
+  letter-spacing: 1px;
+  color: var(--muted);
+}
+
+.btn {
+  display: inline-block;
+  padding: 18px 32px;
+  font-size: 16px;
+  color: var(--bg-deep);
+  text-decoration: none;
+  background: var(--yellow);
+  border: 4px solid var(--bg-deep);
+  box-shadow:
+    0 0 0 4px var(--ink),
+    8px 8px 0 4px var(--pink);
+}
+
+.btn:hover {
+  background: var(--yellow-soft);
+  transform: translate(-3px, -3px);
+  box-shadow:
+    0 0 0 4px var(--ink),
+    11px 11px 0 4px var(--cyan);
+}
+
+.btn:active {
+  transform: translate(5px, 5px);
+  box-shadow:
+    0 0 0 4px var(--ink),
+    3px 3px 0 4px var(--pink);
+}
+
+@media (max-width: 520px) {
+  .title { font-size: 24px; }
+  .card { padding: 24px 14px 30px; }
+  .btn { padding: 14px 20px; font-size: 13px; }
+  .tips { font-size: 14px; }
+  .tips1 { font-size: 12px; }
+}

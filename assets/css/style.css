@@ -1,0 +1,80 @@
+@font-face {
+  font-family: "Press Start 2P";
+  src: url("../fonts/PressStart2P-Regular.ttf") format("truetype");
+}
+
+:root {
+  --bg-deep: #0d0a24;
+  --bg-mid: #1a1145;
+  --bg-end: #2a1650;
+  --panel: rgba(13, 10, 36, 0.72);
+
+  --ink: #fff7e6;
+  --text-soft: #cfe3ff;
+  --muted: #9a8fc7;
+  --white: #ffffff;
+
+  --pink: #ff5ea8;
+  --yellow: #ffd93d;
+  --yellow-soft: #fff3a8;
+  --cyan: #4dd0ff;
+  --green: #7cff6b;
+  --purple: #b388ff;
+  --orange: #ff9f43;
+
+  --glow-purple: rgba(179, 136, 255, 0.35);
+  --glow-pink: rgba(255, 94, 168, 0.28);
+  --shadow: rgba(0, 0, 0, 0.5);
+  --spot-glow: rgba(77, 208, 255, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Press Start 2P", "Microsoft YaHei", sans-serif;
+  text-align: center;
+  background:
+    radial-gradient(circle at 20% 15%, var(--glow-purple), transparent 45%),  
+    radial-gradient(circle at 82% 78%, var(--glow-pink), transparent 50%),
+    linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 55%, var(--bg-end) 100%);
+}
+
+.stars {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(2px 2px at 8% 12%, var(--white) 50%, transparent 51%),
+    radial-gradient(2px 2px at 22% 36%, var(--yellow) 50%, transparent 51%),
+    radial-gradient(2px 2px at 35% 8%, var(--cyan) 50%, transparent 51%),
+    radial-gradient(2px 2px at 48% 24%, var(--white) 50%, transparent 51%),
+    radial-gradient(2px 2px at 62% 6%, var(--pink) 50%, transparent 51%),
+    radial-gradient(2px 2px at 74% 30%, var(--white) 50%, transparent 51%),
+    radial-gradient(2px 2px at 88% 14%, var(--green) 50%, transparent 51%),
+    radial-gradient(2px 2px at 93% 44%, var(--white) 50%, transparent 51%),
+    radial-gradient(2px 2px at 12% 64%, var(--white) 50%, transparent 51%),
+    radial-gradient(2px 2px at 30% 82%, var(--yellow) 50%, transparent 51%),
+    radial-gradient(2px 2px at 68% 72%, var(--cyan) 50%, transparent 51%),
+    radial-gradient(2px 2px at 86% 88%, var(--white) 50%, transparent 51%);
+  animation: twinkle 2.4s steps(2, end) infinite alternate;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.9; }
+  50% { opacity: 0.35; }
+}
+
+.c1 { color: var(--pink); }
+.c2 { color: var(--yellow); }
+.c3 { color: var(--cyan); }
+.c4 { color: var(--green); }

@@ -1,0 +1,124 @@
+.cast-wrap {
+  max-width: 1040px;
+  text-align: center;
+}
+
+.cast-back {
+  margin-bottom: 26px;
+  font-size: 11px;
+}
+
+.cast-title {
+  margin-bottom: 22px;
+  font-size: 24px;
+}
+
+.cast-card {
+  padding: 14px;
+  background: var(--panel);
+  border: 4px solid var(--ink);
+  box-shadow:
+    0 0 0 6px var(--cyan),
+    12px 12px 0 6px var(--shadow);
+}
+
+.cast-stage {
+  position: relative;
+  width: 100%;
+}
+
+.cast-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cast-spot {
+  position: absolute;
+  width: 18.5%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  border: 3px solid transparent;
+  transition: border-color 0.15s steps(2, end), background-color 0.15s steps(2, end);
+}
+
+.cast-spot:hover {
+  border-color: var(--cyan);
+  background-color: var(--spot-glow);
+}
+
+.spot-yumeko {
+  left: 31.07%;
+  top: 25.69%;
+}
+
+.spot-koto {
+  left: 50.14%;
+  top: 24.44%;
+}
+
+.spot-lemon {
+  left: 71.33%;
+  top: 22.56%;
+}
+
+.spot-kaju {
+  left: 24.72%;
+  top: 65.16%;
+}
+
+.spot-anna {
+  left: 49.44%;
+  top: 65.16%;
+}
+
+.spot-chika {
+  left: 70.62%;
+  top: 64.54%;
+}
+
+.cast-hint {
+  margin-top: 20px;
+  font-family: "Pixelify Sans", "Microsoft YaHei", sans-serif;
+  font-size: 15px;
+  color: var(--yellow);
+}
+
+.cast-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 14px;
+  margin-top: 16px;
+}
+
+.cast-nav a {
+  display: inline-block;
+  padding: 8px 12px;
+  font-family: "Pixelify Sans", "Microsoft YaHei", sans-serif;
+  font-size: 13px;
+  color: var(--ink);
+  text-decoration: none;
+  background: var(--bg-mid);
+  border: 2px solid var(--cyan);
+}
+
+.cast-nav a:hover {
+  color: var(--bg-deep);
+  background: var(--yellow);
+}
+
+@media (max-width: 520px) {
+  .cast-title {
+    font-size: 20px;
+  }
+
+  .cast-card {
+    padding: 8px;
+  }
+
+  .cast-hint {
+    font-size: 13px;
+  }
+}
